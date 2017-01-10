@@ -1,5 +1,5 @@
 Biz bu proyektdə, yerli `AzeMUG` adlı storage engine yazmağı nəzərdə tutmuşuq.
-Təbii ki, bu 2-3 sətr kod olmayacaq və bu səbəbdən bu tip iri proyektlərin prosesini mərhələlərlə izah etməyə çalışmaq yaxşıdır. 
+Təbii ki, bu 3-5 sətr kod olmayacaq və bu səbəbdən, bu tip iri proyektlərin prosesini mərhələlərlə izah etməyə çalışmaq yaxşıdır. 
 Ümumiyyətlə isə, Test-Driven metodundan istifadə edəsi olsaq, best practice bu yöndədir ki, hər dəfə koda əlavələr etdikdə, yeni funksionallıq əlavə etdikdə, onu test etməli, uğurlu olduqda davam etməliyik.
 
 Ümumiyyətlə isə, işlək bir Storage Engine bəzi core(əsas) funksionallıqları özündə birləşdirməlidir. 
