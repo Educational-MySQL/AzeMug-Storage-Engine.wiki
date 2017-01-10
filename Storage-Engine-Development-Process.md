@@ -26,3 +26,13 @@ Create Table: CREATE TABLE `t1` (
 ) ENGINE=AZEMUG DEFAULT CHARSET=utf8
 1 row in set (0.00 sec)
 ```
+
+2. Cədvəllərlə iş (working with tables) - Ümumiyyətlə biz fiziki təbəqənin abstraktlaşdırılmasından danışırıqsa, bu zaman belə çıxır ki, storage engine-ımız fayllarla düzgün işləməlidir. Daha dəqiq desək fayl üzərində, yaratma(creating), açma(opening), bağlama(closing) və silmə(deleting) əməliyyatlarını düzgün yerinə yetirməlidir. Bu mərhələdə, bizim engine fayllarla işləmək üçün lazım olan əməliyyatları dəstəkləməlidir.
+
+3. Məlumatın oxunması və yazılması (reading and writing data) - Storage Engine-a həqiqi engine demək üçün ən azından məlumatı cədvələ(fayla) yazıb və oxumaq lazımdır. Bu mərhələdə, bu iş üçün lazım olan kod əlavə olunmalıdır.
+
+4. Məlumatın yenilənməsi və silinməsi (updating and deleting data) - Sizin storage engine application-lar üçün faydalı olması üçün, məlumatın yenilənməsi və silinməsini dəstəkləməlidir. 
+
+5. Məlumatın indexlənməsi (indexing the data)  - Tam funksional storage engine, sürətli təsadüfi oxuma(random reads) və range sorğuları dəstəkləmək üçün indexləmə dəstəyi təqdim etməlidir. Sözsüz ki, bu bəlkə də, storage engine development prosesin ən mürəkkəb hissələrindən biridir. İndexləmə alqoritmlərindən sadəsini seçib istifadə etməyə çalışacıq.
+
+6. Tranzaksiya dəstəyi - Çox güman ki, bizim storage engine həm də tranzaksiya dəstəyi təqdim edəcək. Bu mərhələdə, bizim storage engine həqiqi relasional storage mexanizm olacaq.
