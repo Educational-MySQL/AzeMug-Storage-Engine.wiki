@@ -6,3 +6,7 @@
 [**Storage Engine nədir?**](https://github.com/Educational-MySQL/AzeMug-Storage-Engine/wiki/Storage-Engine-n%C9%99dir%3F)
 
 [**Storage Engine Development Process**](https://github.com/Educational-MySQL/AzeMug-Storage-Engine/wiki/Storage-Engine-Development-Process)
+
+# Source koda əlavələr, Development hissə.
+
+[Stage 1: Stubbing the Engine \ AzeMUG engine-nın install olunması](https://github.com/Educational-MySQL/AzeMug-Storage-Engine/wiki/Stage-1:-Stubbing-the-Engine-%5C-AzeMUG-enginen%C4%B1n-install-olunmas%C4%B1)
