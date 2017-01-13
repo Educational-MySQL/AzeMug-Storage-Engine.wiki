@@ -2,7 +2,7 @@
 
 Bu işdə məqsəd, database internals və yaxud RDBMS sistemlərinin daxili işləmə prinsipləri ilə maraqlanan Azərbaycan əhalisinə, başlanğıc anlayışları verməkdir.
 
-Məhşur suallardan biri, bu iş üçün nəyə görə MySQL seçilib?
+Məşhur suallardan biri, bu iş üçün nəyə görə MySQL seçilib?
 
 Bir çox səbəblər var, lakin əsası Open Source olması, "Pluggable Engine" mexanizmini təqdim etməsi, geniş bug məlumat bazası, community və resursun olmasıdır. 
 
