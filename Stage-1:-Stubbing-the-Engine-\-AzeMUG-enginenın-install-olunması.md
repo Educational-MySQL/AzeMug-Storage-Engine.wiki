@@ -77,4 +77,20 @@ Cədvəlin meta faylının yaranmasını yoxlayırıq:
 ```
 sh@sh-ubuntu:~/sandboxes/msb_5_6_35/data/str$ ls
 db.opt  t1.frm
-``` 
+```
+
+Biz cədvəlimizin hal-hazırkı vəziyyəti ilə, hətta insert və select əmrlərini də yerinə yetirə bilərik. Lakin, nəzərə almalıyıq ki, bu mərhələdə bizim storage engine, data file(tablespace) yaratmır və bu fayllar işləyə bilmir.
+Verilmiş insert görməzdən gəlinir:
+
+```
+mysql [localhost] {msandbox} (str) > insert into t1(i) values(1);
+Query OK, 1 row affected (0.00 sec)
+
+mysql [localhost] {msandbox} (str) > insert into t1(i) values(2);
+Query OK, 1 row affected (0.00 sec)
+
+mysql [localhost] {msandbox} (str) > select * from t1;
+Empty set (0.00 sec)
+```
+
+Təbrik edirik. Siz MySQL üçün yeni Storage Engine yazmağın birinci mərhələsini bitirmiş oldunuz.
