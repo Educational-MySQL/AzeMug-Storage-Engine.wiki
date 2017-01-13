@@ -10,6 +10,7 @@ Bu mərhələli işdir və nəzərə almaq lazımdır ki, dünya standartına uy
 
 Əlavə resurslar:
 MySQL İnternals rəsmi dokumentasiya linki - [mysql-internals](https://dev.mysql.com/doc/internals/en/)
+
 MySQL 8.0 Doxygen tipində source code dokumentasiyası - [MySQL 8.0 source code doc](http://dev.mysql.com/doc/dev/mysql-server/latest/)
 
 Faydalı kitablar:
