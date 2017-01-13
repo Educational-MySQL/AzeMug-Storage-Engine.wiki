@@ -9,11 +9,12 @@ MySQL bilik dedikdə, bu özlüyündə həm SQL, həm də administration bilikl�
 Bu mərhələli işdir və nəzərə almaq lazımdır ki, dünya standartına uyğun biliklər əldə etməklə nəticələnir. Odur ki, asanı yox, çətini seçmək lazımdır. Bizim, Azərbaycan tələbələrinin vaxtlarını itirib, ziyan etmələri haqda, ümumiyyətlə, düzgün yola keçməklə bağlı [MANİFESTİMİZİ](http://www.technet.az/2016/12/03/t%c9%99l%c9%99b%c9%99l%c9%99rin-v%c9%99ziyy%c9%99ti-t%c9%99crub%c9%99-axtarisi-v%c9%99-open-source-haqqinda-manifest/) oxumağınızı məsləhət görürük.
 
 Əlavə resurslar:
-MySQL İnternals rəsmi dokumentasiya linki - [mysql-internals](https://dev.mysql.com/doc/internals/en/)
+1. MySQL İnternals rəsmi dokumentasiya linki - [mysql-internals](https://dev.mysql.com/doc/internals/en/)
 
-MySQL 8.0 Doxygen tipində source code dokumentasiyası - [MySQL 8.0 source code doc](http://dev.mysql.com/doc/dev/mysql-server/latest/)
+2. MySQL 8.0 Doxygen tipində source code dokumentasiyası - [MySQL 8.0 source code doc](http://dev.mysql.com/doc/dev/mysql-server/latest/)
 
 Faydalı kitablar:
-[Understanding MySQL Internals: Discovering and Improving a Great Database](https://www.amazon.com/Understanding-MySQL-Internals-Discovering-Improving/dp/0596009577/)
 
-[Expert MySQL](https://www.amazon.com/Expert-MySQL-Experts-Voice-Databases/dp/1430246596/)
+1. [Understanding MySQL Internals: Discovering and Improving a Great Database](https://www.amazon.com/Understanding-MySQL-Internals-Discovering-Improving/dp/0596009577/)
+
+2. [Expert MySQL](https://www.amazon.com/Expert-MySQL-Experts-Voice-Databases/dp/1430246596/)
