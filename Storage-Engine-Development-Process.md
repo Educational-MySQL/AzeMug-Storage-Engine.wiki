@@ -4,7 +4,7 @@ Təbii ki, bu 3-5 sətr kod olmayacaq və bu səbəbdən, bu tip iri proyektlər
 
 Ümumiyyətlə isə, işlək bir Storage Engine bəzi core(əsas) funksionallıqları özündə birləşdirməlidir. 
 
-1. _Stubbing the engine_ - İlkin mərhələ, storage engine-ı MySQL Server-ə uğurla plug-in etməkdir.Yəni, mən storage engine-ı plugin kimi install edə bilməliyəm. Daha sonra, boş bir cədvəl yarada bilməliyəm. Nümunə:
+1. [_Stubbing the engine_](https://github.com/Educational-MySQL/AzeMug-Storage-Engine/wiki/Stage-1:-Stubbing-the-Engine-%5C-AzeMUG-enginen%C4%B1n-install-olunmas%C4%B1) - İlkin mərhələ, storage engine-ı MySQL Server-ə uğurla plug-in etməkdir.Yəni, mən storage engine-ı plugin kimi install edə bilməliyəm. Daha sonra, boş bir cədvəl yarada bilməliyəm. Nümunə:
 
 ```
 show plugins\G
