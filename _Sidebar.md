@@ -10,3 +10,5 @@
 # Development hissə.
 
 [**Stage 1: Stubbing the Engine \ AzeMUG engine-nın install olunması**](https://github.com/Educational-MySQL/AzeMug-Storage-Engine/wiki/Stage-1:-Stubbing-the-Engine-%5C-AzeMUG-enginen%C4%B1n-install-olunmas%C4%B1)
+
+[**Cədvəllərlə iş (working with tables)**](https://github.com/Educational-MySQL/AzeMug-Storage-Engine/wiki/Stage-2:-C%C9%99dv%C9%99ll%C9%99rl%C9%99-i%C5%9F-(working-with-tables))
